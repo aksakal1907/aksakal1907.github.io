@@ -1,0 +1,30 @@
+:root{--bg:#07101f;--panel:#0f1e38;--gold:#f2b640;--gold2:#ffe9a3;--text:#e6eef8;--dim:#9fb0c8;--line:#24365a}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:radial-gradient(1200px 600px at 20% -10%,#1c3a6b 0%,var(--bg) 60%);color:var(--text);line-height:1.6}
+a{color:var(--gold)}
+header{padding:28px 20px 8px;max-width:960px;margin:auto;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header .brand{font-weight:800;letter-spacing:.06em;font-size:22px}
+header .brand small{display:block;font-weight:500;letter-spacing:0;color:var(--dim);font-size:14px}
+nav{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--text);opacity:.85}
+nav a:hover{opacity:1;color:var(--gold)}
+main{max-width:960px;margin:auto;padding:8px 20px 60px}
+.card{background:linear-gradient(180deg,#132648,#0b1730);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:18px 0}
+h1{font-size:30px;margin:.2em 0}
+h2{color:var(--gold2);font-size:20px;margin-top:1.6em}
+h3{font-size:16px;margin-bottom:.2em}
+.lang{display:flex;gap:8px;margin:6px 0 4px}
+.lang button{background:#16294d;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 14px;cursor:pointer;font-weight:600}
+.lang button.on{background:var(--gold);color:#2a1604;border-color:var(--gold)}
+[data-lang]{display:none}
+[data-lang].show{display:block}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.game{background:#0d1c36;border:1px solid var(--line);border-radius:12px;padding:16px}
+.game b{display:block;font-size:16px}
+.game span{color:var(--dim);font-size:13px}
+.game a{display:inline-block;margin-top:10px;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+th{background:#132648;color:var(--gold2)}
+.muted{color:var(--dim);font-size:14px}
+footer{max-width:960px;margin:auto;padding:20px;color:var(--dim);font-size:13px;border-top:1px solid var(--line)}
